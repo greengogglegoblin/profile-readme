@@ -8,7 +8,7 @@ This is for IS-1003, and I am currently a linguistics major with a cybersecurity
 ## 🎉 Interests
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0052CC?logo=protonvpn&logoColor=white)
 ![Linguistics](https://img.shields.io/badge/Linguistics-orange)
-![Illustration](https://img.shields.io/Illustration-pink)
+![Illustration](https://img.shields.io/badge/Illustration-pink)
 ## 🔗 Links
 [![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/greengogglegoblin)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/torijeon)
