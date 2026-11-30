@@ -2,7 +2,7 @@
 ##  About Me
 This is for IS-1003, and I am currently a linguistics major with a cybersecurity minor. I do illustration commissions on the side as a freelance thing, but I am not actually employed currently. I enjoy art outside of my commissions as well and have gotten back into reading.
 ## ⚒️ Skills
-![Graphic Design](https://img.shields.io/badge/portfolio=pink)
+![Graphic Design](https://img.shields.io/badge/Git-FF96C0?logo=git&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 ## 🎉 Interests
